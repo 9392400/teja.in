@@ -1,0 +1,247 @@
+jQuery(document).ready(function () {
+
+
+    jQuery('form .loan-eligible div.subject').hide();
+    jQuery('form .loan-eligible div.subject1').hide();
+    jQuery('[name="radio-592"]').click(function () {
+        let value = jQuery('[name="radio-592"]:checked').val();
+        if (value == "Yes") {
+            jQuery('form .loan-eligible div.subject').hide();
+            jQuery('form .loan-eligible div.subject1').show();
+        }
+        else {
+            jQuery('form .loan-eligible div.subject').show();
+            jQuery('form .loan-eligible div.subject1').hide();
+        }
+    })
+
+
+
+    // Banner Carousel
+    jQuery('.banner-carousel.owl-carousel').owlCarousel({
+        loop: true,
+        margin: 0,
+        nav: false,
+        dots: false,
+        autoplay: true,
+        autoplayTimeout: 6000,
+        autoplayHoverPause: true,
+        responsive: {
+            0: {
+                items: 1
+            },
+            600: {
+                items: 1
+            },
+            1000: {
+                items: 1
+            }
+        }
+    });
+
+    // Loader Animation
+    setTimeout(function () {
+        jQuery('.loader-wrapper').fadeOut(500);
+    }, 500);
+    window.addEventListener('beforeunload', function () {
+        jQuery('.loader-wrapper').show();
+        setTimeout(function () {
+            jQuery('.loader-wrapper').fadeOut(500);
+        }, 3500);
+    });
+
+    // Animate on Scrolling
+
+    jQuery('.fade-up').attr('data-aos', 'fade-up');
+    jQuery('.fade-down').attr('data-aos', 'fade-down');
+    jQuery('.fade-left').attr('data-aos', 'fade-left');
+    jQuery('.fade-right').attr('data-aos', 'fade-right');
+    jQuery('.fade-up-right').attr('data-aos', 'fade-up-right');
+    jQuery('.fade-up-left').attr('data-aos', 'fade-up-left');
+
+    jQuery('.zoom-in').attr('data-aos', 'zoom-in');
+    jQuery('.zoom-out').attr('data-aos', 'zoom-out');
+    jQuery('.zoom-in-right').attr('data-aos', 'zoom-in-right');
+    jQuery('.zoom-in-left').attr('data-aos', 'zoom-in-left');
+    jQuery('.zoom-out-right').attr('data-aos', 'zoom-out-right');
+    jQuery('.zoom-out-left').attr('data-aos', 'zoom-out-left');
+
+    jQuery('.aos-500').attr('data-aos-duration', '500')
+    jQuery('.aos-600').attr('data-aos-duration', '600');
+    jQuery('.aos-700').attr('data-aos-duration', '700');
+    jQuery('.aos-800').attr('data-aos-duration', '800');
+    jQuery('.aos-900').attr('data-aos-duration', '900');
+
+    AOS.init();
+
+    // Text Reveal
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    const split = new SplitType(".cool-split h2", {
+        types: "words, chars",
+    });
+
+    const tl = gsap
+        .timeline({
+            scrollTrigger: {
+                trigger: ".banner",
+                start: "30% 0%",
+                end: "+=50%",
+                scrub: 0.5,
+                // markers:true,
+            },
+        })
+        .set(
+            split.chars,
+            {
+                duration: 0.3,
+                color: "#000000",
+                stagger: 0.1,
+            },
+            0.1
+        );
+
+    // EMI Calculator 
+
+    var t = jQuery("#loanAmount");
+    var a = jQuery("#interestRate");
+    var e = jQuery("#loanTenure");
+    var years = jQuery("#year_loanTenure");
+    var r = jQuery("#gracePeriod");
+
+    const emi = function () {
+        var i = parseFloat(t.val() || 0);
+        var p = parseFloat(a.val() || 0) / 12 / 100;
+        var l = parseInt(e.val() || 0);
+        var y = parseInt(years.val() || 0);
+        if (y > 0) {
+            l = l + (y * 12);
+        }
+        var u = parseInt(r.val() || 0);
+        var s = l + u;
+        var v = i * p * Math.pow(1 + p, s) / (Math.pow(1 + p, s) - 1);
+        var d = v * s;
+        var c = d - i;
+
+        jQuery('#res_monEMI').text('₹' + v.toFixed(2));
+        jQuery('#res_pAmount').text('₹' + i.toFixed(2));
+        jQuery('#res_totInterest').text('₹' + c.toFixed(2));
+        jQuery('#res_totAmount').text('₹' + d.toFixed(2));
+
+        // EMI Graph
+
+        const ctx = document.getElementById('loanGraph');
+
+        if (window.myChart) {
+            window.myChart.destroy();
+        }
+
+        window.myChart = new Chart(ctx, {
+            type: 'pie',
+            data: {
+                labels: ['Principal Amount', 'Total Interest'],
+                datasets: [{
+                    label: '',
+                    data: [i, c],
+                    borderWidth: 1,
+                    backgroundColor: ['#212529', '#80f326']
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        display: false,
+                    },
+                    x: {
+                        display: false,
+                    }
+
+                }
+            }
+        });
+
+    }; t.on("input", emi); a.on("input", emi); e.on("input", emi); r.on("input", emi); years.on("input", emi); emi()
+    jQuery(t).trigger("input");
+
+
+    // Home Page POPUP Events
+
+    jQuery('.close-offerpopup').click(function () {
+        jQuery('.offerpopup-bg').fadeOut();
+    });
+
+    // Contact Form POPUP
+
+    jQuery('.contactform-open , .sb_services').click(function () {
+        jQuery('body,html').css('overflow', 'hidden');
+        jQuery('.contactformpopup-bg').fadeIn();
+    });
+
+    jQuery('.close-contactformpopup').click(function () {
+        jQuery('body,html').attr('style', '');
+        jQuery('.contactformpopup-bg').fadeOut();
+    });
+
+    // Loan Eligible Form POPUP
+
+    jQuery('.loaneligible-open').click(function () {
+        jQuery('body,html').css('overflow', 'hidden');
+        jQuery('.loaneligible-bg').fadeIn();
+    });
+
+    jQuery('.close-loaneligible').click(function () {
+        jQuery('body,html').attr('style', '');
+        jQuery('.loaneligible-bg').fadeOut();
+    });
+
+    // Submit Button Event COnfitte
+
+    // start
+    const start = () => {
+        // setTimeout(function () {
+        confetti.start()
+        // }, 1000); // 1000 is time that after 1 second start the confetti ( 1000 = 1 sec)
+    };
+    //  Stop
+    const stop = () => {
+        setTimeout(function () {
+            confetti.stop()
+
+        }, 3000); // 5000 is time that after 5 second stop the confetti ( 5000 = 5 sec)
+    };
+    function addedsuccess() {
+        start();
+        stop();
+    }
+
+    jQuery('.form-submit .submit .submit-btn').click(function () {
+        // alert('Submitted POPUP');
+        jQuery(document).on('wpcf7mailsent', function () {
+            addedsuccess();
+            jQuery('.cus-form-popup:visible').fadeOut();
+            jQuery('.formsuccess-bg').fadeIn(1500);
+            setTimeout(function () {
+                jQuery('.formsuccess-bg').fadeOut(1500);
+                jQuery('body,html').attr('style', '');
+            }, 3000);
+        });
+    });
+
+    // Remove Towk Text
+
+    setInterval(function () {
+        jQuery('iframe').contents().find('a[href="https://www.tawk.to/?utm_source=tawk-messenger&utm_medium=link&utm_campaign=referral&utm_term=67dbb5c9a61daa190ec40a1e"]').hide()
+    }, 100)
+
+});
+
+// header JS
+jQuery(window).scroll(function () {
+    if (jQuery(document).scrollTop() > jQuery('header').height()) {
+        jQuery("body").addClass("sticky");
+    } else {
+        jQuery("body").removeClass("sticky");
+    }
+});

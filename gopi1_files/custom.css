@@ -1,0 +1,1057 @@
+[tabindex="-1"]:focus, input:read-write:focus, select:focus, textarea:focus {
+    outline: 0;
+    box-shadow: 0 0 3px 0 transparent !important;
+    --formfieldbordercolor: transparent !important;;
+}
+
+.banner-carousel .owl-nav {
+    display: none;
+}
+
+body.login .login h1 a{
+    background-image: none, url(https://studybankloan.com/wp-content/uploads/2024/12/Sbank_logo.png) !important;
+}
+
+
+html , body{
+    overflow-x: hidden;
+}
+
+.close-contactformpopup,
+.close-offerpopup,
+.close-loaneligible {
+    cursor: pointer;
+}
+
+.cus-form-popup{
+    height:95vh;
+}
+.cus-form-popup .popup-body{
+    height: 100%;
+    overflow-y: auto;
+}
+
+body header .fixed-header {
+    display: none;
+}
+
+body.sticky header .fixed-header {
+    display: block;
+}
+
+.contactformpopup-bg,
+.loaneligible-bg,
+.formsuccess-bg {
+    display: none;
+}
+
+/* Header Sub */
+
+ul.sub-menu li.menu-item.menu-item-type-post_type {
+    position: relative;
+}
+
+ul.sub-menu li.menu-item.menu-item-type-post_type::before {
+    content: '\f105';
+    position: absolute;
+    font-family: fontawesome;
+    color: #212529;
+    top: 50%;
+    right: 14px;
+    transform: translate(-50%, -50%);
+    font-size: 12px;
+    opacity: 0;
+    transition: all 0.3s;
+}
+
+ul.sub-menu li.menu-item.menu-item-type-post_type:hover::before {
+    opacity: 1;
+}
+
+ul.sub-menu li.menu-item.menu-item-type-post_type a.hfe-sub-menu-item {
+    transition: all 0.3s;
+}
+
+ul.sub-menu li.menu-item.menu-item-type-post_type a.hfe-sub-menu-item:hover {
+    transform: translateX(10px) !important;
+}
+
+/* Why Choose Us Flip Cards */
+
+.flip-container {
+    perspective: 1000px;
+}
+
+.flip-card {
+    width: 100%;
+    height: 180px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: all 0.6s;
+    cursor: pointer;
+}
+
+.flip-container:hover .flip-card {
+    transform: rotateY(180deg);
+}
+
+.flip-card .front,
+.flip-card .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.flip-card .back {
+    transform: rotateY(180deg);
+}
+
+/* Reviews Section */
+
+.reviews-wrap .review-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem;
+    border-radius: 2rem;
+    background: #fff;
+    margin: 30px 14px;
+    box-shadow: 0px 0px 18px 0px rgba(0,0,0,0.09);
+}
+
+.reviews-wrap .review-item::after {
+    content: "";
+    position: absolute;
+    top: -46px;
+    right: 40px;
+    width: 110px;
+    height: 110px;
+    background: url('/wp-content/uploads/2025/03/Quote-Icon.svg');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.reviews-wrap .review-item p {
+    margin-bottom: 0px;
+}
+
+.reviews-wrap .review-item .stars p.review-stars {
+    margin: 8px 0px 0px;
+    display: flex;
+    gap: 8px;
+    font-size: 20px;
+    color: #FFB200;
+}
+
+.reviews-wrap .review-item .review-title {
+    margin-top: 1rem;
+}
+
+.reviews-wrap .review-item .review-logo {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.reviews-wrap .review-item .review-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reviews-wrap .review-item .description p {
+    font-size: 16px;
+    line-height: 24px;
+    font-family: 'Manrope';
+    color: rgba(33,37,41,0.75);
+    margin: 10px;
+    text-align: center;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.reviews-wrap .review-item h3.client-name {
+    font-size: 18px;
+    line-height: 20px;
+    font-family: 'Unbounded';
+    margin: 0px;
+    text-align: center;
+    color: #212529;
+}
+
+.reviews-wrap .review-item p.clg-name {
+    font-family: 'Manrope';
+    text-align: center;
+    font-size: 15px;
+    font-weight: 400;
+    color: #212529BF;
+}
+
+.reviews-wrap .owl-nav,
+.blog-wrap .owl-nav {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 110%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.reviews-wrap .owl-nav button,
+.blog-wrap .owl-nav.disabled button {
+    position: relative;
+    background-color: #000;
+    padding: 24px;
+    border-radius: 50%;
+    transition: all 0.3s;
+    border: none;
+}
+
+.reviews-wrap .owl-nav button:hover,
+.blog-wrap .owl-nav button:hover {
+    background-color: #80F326;
+}
+
+.reviews-wrap .owl-nav button span,
+.blog-wrap .owl-nav button span {
+    display: none;
+}
+
+.reviews-wrap .owl-nav button::before,
+.blog-wrap .owl-nav button::before {
+    content: '\f104';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: fontawesome;
+    font-size: 14px;
+    color: #fff;
+    z-index: 2;
+}
+
+.reviews-wrap .owl-nav button.owl-next::before,
+.blog-wrap .owl-nav button.owl-next::before {
+    content: '\f105';
+}
+
+.reviews-wrap .owl-nav button:hover:before,
+.blog-wrap .owl-nav button:hover:before {
+    color: #000;
+}
+
+.reviews-wrap .owl-nav button::after,
+.blog-wrap .owl-nav button::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #80F326;
+    transition: all 0.4s;
+}
+
+.reviews-wrap .owl-nav button:hover::after,
+.blog-wrap .owl-nav button:hover::after {
+    transform: translate(-50%, -50%) scale(1.02);
+    z-index: 1;
+}
+
+/* Benefits Section */ 
+
+.bene-img {
+    position: relative;
+    transition: all 0.5s;
+}
+
+.benefit:hover .bene-img {
+    transform: scale(1.15);
+}
+
+.benefit::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3) !important;
+    transition: all 0.3s;
+    z-index: 1;
+}
+
+.benefit:hover:before {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.benefit .overflow .bene-text {
+    transform: translateY(100%);
+    transition: all 0.5s;
+}
+
+.benefit:hover .overflow .bene-text {
+    transform: translateY(0%);
+}
+
+/* Blogs Section */
+.blog-wrap .blogs-item {
+    margin: 20px 15px;
+    overflow: hidden;
+    height: max-content;
+    border-radius: 2rem;
+    box-shadow: 0px 0px 18px 0px rgba(0,0,0,0.09);
+}
+
+.blog-wrap.blogs-page .blogs-item {
+    /* margin: 20px 15px; */
+    /* --- */
+    display: flex;
+    /* overflow: hidden;
+    height: max-content;
+    border-radius: 2rem;
+    box-shadow: 0px 0px 18px 0px rgba(0,0,0,0.09); */
+}
+
+.blog-wrap .blogs-item .blogs-img, 
+.blog-wrap .blogs-item .blogs-img a {
+    overflow: hidden;
+    height: 275px;
+}
+
+.blog-wrap.blogs-page .blogs-item .blogs-img, 
+.blog-wrap.blogs-page .blogs-item .blogs-img a {
+    /* overflow: hidden; */
+    height: 300px;
+    /* --- */
+    width: 40%;
+}
+
+.blog-wrap .blogs-item .blogs-img a img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s;
+}
+
+.blog-wrap .blogs-item:hover .blogs-img a img {
+    transform: scale(1.1);
+}
+
+.blog-wrap .blogs-item .content {
+    padding: 1.5rem;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.blog-wrap.blogs-page .blogs-item .content {
+    /* padding: 1.5rem;
+    background: #fff; */
+    /* --- */
+    width: 60%;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5px; */
+}
+
+.blog-wrap .blogs-item .content .date p {
+    font-family: 'Manrope';
+    font-size: 14px;
+    line-height: 18px;
+    margin-bottom: 5px;
+}
+
+.blog-wrap.blogs-page .blogs-item .content .category {
+    margin-bottom: 1.8rem;
+}
+
+.blog-wrap .blogs-item .content .category {
+    margin-bottom: 1rem;
+}
+
+.blog-wrap .blogs-item .content .category span {
+    font-family: 'Manrope';
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+    background-color: rgba(33,37,41,0.25);
+    border-radius: 21px;
+    padding: .3rem .55rem;
+}
+
+.blog-wrap .blogs-item .content .post-footer {
+    /* margin-top: 40px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post-share .a2a_kit.a2a_kit_size_16.addtoany_list {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.blog-wrap .blogs-item .content .blogs-title a.blog-name {
+    font-size: 16px;
+    line-height: 20px;
+    font-family: 'Unbounded';
+    font-weight: 500;
+    color: #000;
+    transition: all 0.3s;
+}
+
+.blog-wrap .blogs-item .content .blogs-title a.blog-name:hover {
+    color: #80F326;
+}
+
+/* Blogs Page CSS */
+
+.blogs-banner {
+    padding: 2rem 0px;
+}
+
+.blogs-banner .container.blog-page {
+    max-width: 1300px !important;
+    height: 500px;
+    background: url('/wp-content/uploads/2025/03/Blogs.avif');
+    border-radius: 2rem;
+    padding: 4rem;
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.blogs-banner .container.blog-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, var( --e-global-color-primary ) 60%, #FFFFFF00 100%);
+    z-index: 1;
+    opacity: 0.85;
+}
+
+.blogs-banner .container.blog-page .content {
+    position: relative;
+    z-index: 2;
+}
+
+.blogs-banner .container.blog-page .content p.bread {
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 10px;
+    font-family: 'Manrope';
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 400;
+    line-height: 22px;
+    color: #fff;
+    animation: fade-in-up 1.5s linear;
+}
+
+.blogs-banner .container.blog-page .content p.bread i.fa-solid.fa-angle-right {
+    position: relative;
+    font-size: 12px;
+    margin: 0px 6px;
+    top: 4px;
+}
+
+.blogs-banner .container.blog-page .content p.bread a {
+    color: #80F326;
+}
+
+.blogs-banner .container.blog-page .content h3.page-heading {
+    font-size: 3.5rem;
+    font-family: 'Unbounded';
+    text-transform: capitalize;
+    line-height: 70px;
+    color: #fff;
+    animation: fade-in-up 1.3s ease-in-out;
+}
+
+.blogs-banner .container.blog-page .content h3.page-heading span {
+    background-color: #80f326;
+    font-size: 3rem;
+    padding: 8px 16px;
+    border-radius: 50px;
+    color: #000;
+}
+
+@keyframes fade-in-up {
+    0% {
+        opacity: 0;
+        transform: translateY(100%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+/* Blog Items */
+.container.blog-page {
+    max-width: 1300px !important;
+    padding: 0;
+}
+
+.container.blog-page .nv-index-posts,
+.blog-wrap .nv-index-posts {
+    margin-top: 0px;
+    padding: 0;
+}
+
+.blog-wrap.blogs-page {
+    display: flex !important;
+    flex-wrap: wrap;
+}
+
+.blog-wrap.blogs-page .posts-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    width: 75%;
+    padding: 20px;
+    padding-top: 0px;
+    gap: 20px;
+}
+
+.blog-wrap.blogs-page .posts-wrapper .blogs-item {
+    margin: 0;
+}
+
+.blog-wrap.blogs-page .sidebar-wrap {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #fff;
+}
+
+/* Clients Carosel */
+
+.clients-car-wrap .client-item {
+    padding: 12px 20px;
+    background-color: #F5F4F1;
+    transition: all 0.3s;
+}
+
+.clients-car-wrap .client-item:hover {
+    background-color: #EEFFE0;
+}
+
+.clients-car-wrap .client-item .image {
+    height: 60px;
+    width: 100%;
+    object-fit: contain;
+    object-position: center center;
+}
+
+.clients-car-wrap .client-item .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+}
+
+.clients-car-wrap .owl-nav {
+    display: none;
+}
+
+/* Clients Function */
+
+.clients-fun-wrap {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 24px;
+}
+
+.clients-fun-wrap .client-item {
+    padding: 20px 24px 16px;
+    background-color: #f5f4f1;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+    transition: all 0.3s;
+}
+
+.clients-fun-wrap .client-item:hover {
+    background-color: #eeffe0;
+}
+
+.clients-fun-wrap .client-item .image {
+    height: 50px;
+    width: 100%;
+    object-fit: contain;
+    object-position: center center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clients-fun-wrap .client-item .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+}
+
+.clients-fun-wrap .client-item .text h3 {
+    font-size: 14px;
+    font-family: 'Manrope';
+    font-weight: 400;
+    line-height: 16px;
+    text-align: center;
+    margin: 0;
+}
+
+/* Contact Us Form */
+
+.form-submit {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    row-gap: 20px;
+}
+
+.form-submit .basic-details {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
+.form-submit p {
+    margin-bottom: 0px;
+    position: relative;
+}
+
+.form-submit .wpcf7-not-valid-tip {
+    color: #eb161c;
+    font-size: 10px;
+    letter-spacing: 0.2px;
+    text-align: end;
+    font-weight: 500;
+    font-family: 'Manrope';
+    display: block;
+    position: absolute;
+    right: 0;
+}
+
+.wpcf7-response-output {
+    border: 1px solid #80f326!important;
+    color: #000;
+    font-family: 'Manrope';
+    font-size: 12px;
+    width: max-content;
+    margin: 0 !important;
+    margin-top: 0px !important;
+    border-radius: 4px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.form-submit .input-field {
+    position: relative;
+    width: 100%;
+}
+
+.form-submit .input-field label {
+    color: #000000;
+    font-family: 'Manrope';
+    font-size: 16px !important;
+    line-height: 24px;
+    font-weight: 450 !important;
+    margin-bottom: 0.5rem;
+}
+
+.form-submit .input-field label em {
+    color: #eb161c;
+}
+
+input[type="radio"] {
+    width: 15px !important;
+    height: 15px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.form-submit .input-field input, .form-submit .input-field select, .form-submit .input-field textarea {
+    background: transparent;
+    padding: 11px 20px;
+    border: 1.5px solid #21252960;
+    border-radius: .5rem;
+    font-size: 1rem;
+    font-weight: 400;
+    width: 100%;
+    font-family: 'Manrope';
+    color: #212529 !important;
+    /* position: relative; */
+    z-index: 2;
+    transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+}
+
+.form-submit .input-field textarea {
+    height: 100px !important;
+}
+
+.form-submit .input-field input:focus,
+.form-submit .input-field select:focus,
+.form-submit .input-field textarea:focus {
+    box-shadow: none;
+    border-color: #80F326 !important;
+    background-color: #fff;
+}
+
+.form-submit .subject.input-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.emi-input-group.d-flex {
+    display: flex;
+    flex-direction: row;
+}
+
+.emi-cal-wrap .inputs-container form#emiForm .loan_tenure.form-group {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    /* gap: 8px; */
+}
+
+.emi-cal-wrap .inputs-container form#emiForm .loan_tenure.form-group > label {
+    width: 47%;
+}
+
+.emi-cal-wrap .inputs-container form#emiForm .loan_tenure.form-group > .emi-input-group.d-flex {
+    width: 47%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.emi-cal-wrap .inputs-container form#emiForm .loan_tenure.form-group > .emi-input-group.d-flex input {
+    width: 32%;
+}
+
+.emi-cal-wrap .inputs-container form#emiForm .loan_tenure.form-group > .emi-input-group.d-flex span{
+    font-size: 12px;
+}
+
+.form-submit .subject.input-field .wpcf7-form-control-wrap .wpcf7-list-item label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.aboutus-form .form-submit.contactus-form2 .subject.input-field .subject-radio {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.form-submit .subject.input-field .wpcf7-form-control-wrap .wpcf7-list-item label span.wpcf7-list-item-label {
+    white-space: nowrap;
+    cursor: pointer;
+    font-size: 15px;
+    color: #212529;
+}
+
+.form-submit .input-field.select-associate::before,
+.form-submit.loan-eligible .input-field.subject::before {
+    content: '\f104';
+    position: absolute;
+    top: 44px;
+    right: 20px;
+    transform: rotate(269deg);
+    font-family: fontawesome;
+    font-size: 16px;
+    color: #212529;
+    z-index: 2;
+}
+
+.form-submit .submit {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.form-submit .submit span.wpcf7-form-control-wrap.recaptcha {
+    transform: scale(0.9);
+}
+
+.form-submit .submit .wpcf7-spinner {
+    color: #d9d9d9;
+}
+
+.form-submit .submit p {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    width: 100%;
+}
+
+.form-submit .submit .submit-btn {
+    background-color: #80F326;
+    border-color: #80f326;
+    color: #212529;
+    font-family: 'Unbounded';
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 36px;
+    border-radius: 50px;
+    transition: all 0.4s;
+}
+
+.form-submit .submit .submit-btn:hover {
+    background-color: #FFB200;
+    border-color: #FFB200;
+    color: #000;
+    cursor: pointer;
+}
+
+/* Second contact Form */
+
+.form-submit.contactus-form2 {
+    gap: 10px; 
+}
+
+.form-submit .d-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.form-submit.contactus-form2 .subject.input-field .subject-radio,
+.form-submit.loan-eligible .gender.input-field .gender-radio,
+.form-submit.loan-eligible .whatsapp.input-field .whatsapp-radio,
+.form-submit.loan-eligible .college-offer.input-field .college-radio {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 0px;
+}
+
+.form-submit.loan-eligible .gender.input-field .gender-radio,
+.form-submit.loan-eligible .whatsapp.input-field .whatsapp-radio,
+.form-submit.loan-eligible .college-offer.input-field .college-radio {
+    flex-direction: row;
+    /* gap: 10px; */
+}
+
+.form-submit.loan-eligible .gender.input-field .gender-radio label,
+.form-submit.loan-eligible .whatsapp.input-field .whatsapp-radio label,
+.form-submit.loan-eligible .college-offer.input-field .college-radio label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+}
+
+.form-submit.contactus-form2 .input-field label {
+    font-size: 15px !important;
+}
+
+.form-submit.contactus-form2 .input-field input, 
+.form-submit.contactus-form2 .input-field select, 
+.form-submit.contactus-form2 .input-field textarea ,
+.form-submit.loan-eligible .input-field input, 
+.form-submit.loan-eligible .input-field select, 
+.form-submit.loan-eligible .input-field textarea{
+    padding: 9px 20px !important;
+    font-size: 0.9rem !important;
+}
+
+/* About Us Global Reach Section */
+
+.global-reach .overflow .global-img,
+.global-reach .overflow .global-text {
+    transition: all 0.4s;
+}
+
+.global-reach .overflow .global-img::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.25);
+    transition: all 0.4s;
+}
+
+.global-reach .overflow .global-img::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 0%;
+    height: 0%;
+    border-radius: 50%;
+    background-color: #80f32630;
+    transition: all 0.4s;
+}
+
+.global-reach .overflow:hover .global-img::before {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.global-reach .overflow:hover .global-img::after {
+    border-radius: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.global-reach .overflow:hover .global-img {
+    transform: scale(1.1);
+}
+
+/* EMI Calculator */
+
+.emi-cal-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.emi-cal-wrap .inputs-container {
+    width: 40%;
+    padding: 1.85rem 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    border: 1px solid #80f326;
+    border-radius: 1rem;
+}
+
+.emi-cal-wrap .inputs-container form#emiForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.emi-cal-wrap .inputs-container form#emiForm .form-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.emi-cal-wrap .inputs-container form#emiForm .form-group label {
+    font-family: 'Manrope';
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    color: #000000;
+}
+
+.emi-cal-wrap .inputs-container form#emiForm .form-group input {
+    border: 1px solid #ddd;
+    height: 40px;
+    font-family: 'Manrope';
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.emi-cal-wrap .inputs-container .results {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 70%;
+}
+
+.emi-cal-wrap .inputs-container .results h2 {
+    font-size: 22px;
+    font-family: 'Unbounded';
+    font-weight: 500;
+    margin: 0;
+}
+
+.emi-cal-wrap .inputs-container .results .result-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.emi-cal-wrap .inputs-container .results .result-group p.label {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Manrope';
+}
+
+.emi-cal-wrap .inputs-container .results .result-group p.result {
+    font-size: 18px;
+    font-family: 'Manrope';
+    font-weight: 600;
+    margin: 0;
+}
+
+.emi-cal-wrap .graph-container {
+    width: 50%;
+    padding: 2rem;
+    padding-top: 0rem;
+}
+
+.emi-cal-wrap .graph-container h2 {
+    font-size: 22px;
+    font-family: 'Unbounded';
+    font-weight: 500;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.emi-cal-wrap .graph-container canvas#loanGraph {
+    height: 450px !important;
+    width: 450px !important;
+}
+
+/* Study Aboard Form */
+
+.form-submit .input-field.select-studyaboard::before,.form-submit .input-field.select-offercol::before  {
+    content: '\f104';
+    position: absolute;
+    top: 44px;
+    right: 20px;
+    transform: rotate(269deg);
+    font-family: fontawesome;
+    font-size: 16px;
+    color: #212529;
+    z-index: 2;
+}
+
+
+
+/* Study Aboard Form End*/
